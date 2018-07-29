@@ -3,3 +3,4 @@ Welcome to the Test1 wiki!
 # Kurallar
 ## Kodlama
 ## Dokümantasyon
+Dokümantasyon kuralları burada anlatılmaktadır.
